@@ -74,7 +74,7 @@ def s1(c,t): # 0-4.8
     if 3.0<t: u=ss((t-3.0)/.55); gh(c,gx,1500-(1-u)*330+(10*bump(t,3.55,3.75)))
     K(c,kx,1510-hop,t,look=(-.7,.5) if t<3 else(-.9,-.3),mk='grin',ek='happy' if t>3.9 else '',hl=(-62,-190) if t>2.9 else(-60,-80),brow=(0,-6))
     bike(c,555,1735,1.05); sparkles(c,555,1600,230,t,8,38); c.restore()
-    if t<1.75: k=back(t/.25+.35)*(1-ss((t-1.45)/.25)); text(c,'GOLU LEARNS',540,400,132,'#ffffff',rot=-.04,sc=k); text(c,'CYCLING!',540,560,184,'#ffd23f',rot=-.04,sc=k)
+    if t<1.75: k=back(t/.25+.35)*(1-ss((t-1.45)/.25)); text(c,'LADDOO LEARNS',540,400,112,'#ffffff',rot=-.04,sc=k); text(c,'CYCLING!',540,560,184,'#ffd23f',rot=-.04,sc=k)
     if 3.55<t<4.6: text(c,'CLICK!',400,560,150,'#ffd23f',rot=-.06,sc=back((t-3.55)/.15)*(1-ss((t-4.4)/.2)))
 def s2(c,t): # 4.8-11.3
     th=max(0,1-(t-10.2)*2.3) if t>10.2 else 0
@@ -201,7 +201,7 @@ def s8(c,t): # 32-41
     if 36.8<t<37.8: text(c,'RING RING!',540,380,140,'#7fe3ff',rot=.05*math.sin(t*36),sc=back((t-36.8)/.15)*(1-ss((t-37.6)/.2)))
     if t>39.7:
         q=ss((t-39.7)/.6); r=lerp(1700,490,q); c.save(); c.rectangle(0,0,W,H); c.new_sub_path(); c.arc(540,1150,r,0,2*PI); c.set_fill_rule(cairo.FILL_RULE_EVEN_ODD); rgb(c,'#2b1740'); c.fill(); c.restore()
-        if t>40.0: text(c,'GOLU & CHIKU',540,500,122,'#ffd23f',rot=-.03,sc=back((t-40.0)/.25))
+        if t>40.0: text(c,'LADDOO GANG',540,500,122,'#ffd23f',rot=-.03,sc=back((t-40.0)/.25))
 ep1.BREAKS=[0,4.8,11.3,14.5,17.8,22.4,27.3,32.0,41.2]; ep1.SC=[s1,s2,s3,s4,s5,s6,s7,s8]
 def frame(t,scale=1):
     s=cairo.ImageSurface(cairo.FORMAT_RGB24,int(W*scale),int(H*scale)); c=cairo.Context(s); c.scale(scale,scale); c.set_line_join(cairo.LINE_JOIN_ROUND); c.set_line_cap(cairo.LINE_CAP_ROUND)

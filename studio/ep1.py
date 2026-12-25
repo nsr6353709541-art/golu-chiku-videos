@@ -507,7 +507,7 @@ def scene5(c,t): # 33-40
     if t>39.0:
         q=ss((t-39.1)/.55); bx,by=540+(800-cx)*z,960+(862-cy)*z; r=lerp(1700,255,q)
         c.save(); c.rectangle(0,0,W,H); c.new_sub_path(); c.arc(bx,by,r,0,2*math.pi); c.set_fill_rule(cairo.FILL_RULE_EVEN_ODD); rgb(c,'#2b1740'); c.fill(); c.restore()
-        text(c,'GOLU & CHIKU',540,1290,122,'#ffd23f',rot=-.03,sc=back((t-39.45)/.25) if t>39.45 else 0)
+        text(c,'LADDOO GANG',540,1290,122,'#ffd23f',rot=-.03,sc=back((t-39.45)/.25) if t>39.45 else 0)
 
 BREAKS=[0,5,15,26.0,33,40.6]; SC=[scene1,scene2,scene3,scene4,scene5]
 def frame(t,scale=1):

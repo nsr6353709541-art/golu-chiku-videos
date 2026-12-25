@@ -207,7 +207,7 @@ def s6(c,t): # 32.3-41
     if 0<aft<.75: text(c,'POP!',560,560,230,'#ff6b4a',rot=.06,sc=back(aft/.12)*(1-ss((aft-.55)/.2)))
     if t>39.6:
         q=ss((t-39.6)/.6); bx=540; by=lerp(1000,820,q); c.save(); c.translate(0,0); r=lerp(1700,525,q); c.rectangle(0,0,W,H); c.new_sub_path(); c.arc(bx-10,lerp(1000,1010,q),r,0,2*math.pi); c.set_fill_rule(cairo.FILL_RULE_EVEN_ODD); rgb(c,'#2b1740'); c.fill(); c.restore()
-        if t>39.95: text(c,'GOLU & CHIKU',540,1680,122,'#ffd23f',rot=-.03,sc=back((t-39.95)/.25))
+        if t>39.95: text(c,'LADDOO GANG',540,1680,122,'#ffd23f',rot=-.03,sc=back((t-39.95)/.25))
 ep1.BREAKS=[0,5.2,12,20,28.3,32.3,41.2]; ep1.SC=[s1,s2,s3,s4,s5,s6]
 def frame(t,scale=1):
     s=cairo.ImageSurface(cairo.FORMAT_RGB24,int(W*scale),int(H*scale)); c=cairo.Context(s); c.scale(scale,scale); c.set_line_join(cairo.LINE_JOIN_ROUND); c.set_line_cap(cairo.LINE_CAP_ROUND)
