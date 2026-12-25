@@ -18,7 +18,7 @@
 3. Render each scene: python3 epN.py seg START_FRAME END_FRAME out.mp4 (two at a time), then concat with -c copy.
 4. Write audioN.py, mux with loudnorm I=-15:TP=-1.5, AAC 192k, +faststart.
 5. Check stills, length and loudness. Save as episodes/Golu_Chiku_EpN_Title.mp4 on the `videos` branch.
-6. Upload with made_for_kids true, category 1.
+6. Upload with made_for_kids true, category 1, public. Schedule: one new episode a day, live around 4 pm India time (owner's choice, 25 Dec 2026).
 
 ## Episodes
 1. The Last Laddoo - on YouTube
@@ -28,3 +28,8 @@
 ## Ideas
 - The Ghost Is a Bedsheet
 - Mango Tree Mission
+- Kite Day
+- The Sleepy Alarm Clock
+- Golu the Chef
+- The Muddy Puddle Race
+- Chiku's Tiny Umbrella
