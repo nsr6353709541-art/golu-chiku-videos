@@ -23,7 +23,7 @@
 ## Episodes
 1. The Last Laddoo - on YouTube
 2. The Runaway Balloon - on YouTube
-3. Golu Learns Cycling - uploaded as private, 25 Dec 2026, id tBNQn8OnI08
+3. Golu Learns Cycling - public, 25 Dec 2026, id tBNQn8OnI08
 
 ## Ideas
 - The Ghost Is a Bedsheet
