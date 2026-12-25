@@ -3,11 +3,11 @@
 ## Name (changed 25 Dec 2026)
 - The channel is "Laddoo Gang Toons". Never use the old names "Golu" or "Chiku" in anything a viewer sees: another kids' cartoon channel already uses "Golu Chiku Toons".
 - The code still has functions called golu() and chiku(). That is fine: viewers never see them.
-- The elephant is called Laddoo. In public text call the squirrel "his squirrel friend" until the owner has settled a name; any name chosen for the squirrel will be recorded here.
+- The elephant is Laddoo. The squirrel is Phudki (chosen 25 Dec 2026). Do not use "Chutki": she is a well-known character in another show.
 - End card and on-screen titles use "LADDOO GANG", never the old names.
 
 ## Series
-- Laddoo: baby elephant, always hungry, big "brilliant" plans. The squirrel: small, clever, dragged into every plan.
+- Laddoo: baby elephant, always hungry, big "brilliant" plans. Phudki: small, clever squirrel, dragged into every plan.
 - Slapstick with almost no dialogue: faces, sound words (THUD!, OOPS!), music. 2D, 1080x1920, 30 fps, about 40 seconds.
 - Shape: title in the first 1.5 s, problem, two or three failed tries, big escalation, happy ending, small twist, iris out with "LADDOO GANG".
 - Every episode needs a new story, a new prop and, where possible, a new place. Never re-skin an old one.
@@ -27,10 +27,10 @@
 6. Upload with made_for_kids true, category 1, public. Schedule: one new episode a day, live around 4 pm India time (owner's choice, 25 Dec 2026).
 
 ## Episodes
-1. The Last Laddoo - public, id 3yNXjBiJwXw (old end card)
-2. The Runaway Balloon - public, id V9yMiD5FYxI (old end card)
-3. Laddoo Learns Cycling - public, 25 Dec 2026, id tBNQn8OnI08 (old title and end card)
-Corrected copies of 1 to 3 are in episodes/Laddoo_Gang_Ep*.mp4. Only the owner decides when to swap them; a daily run must not upload or delete them.
+1. The Last Laddoo - public, id sGkVyRB-mwU
+2. The Runaway Balloon - public, id xpkejbQQr50
+3. Laddoo Learns Cycling - public, id WOFPtasMk2g
+(Corrected copies uploaded 25 Dec 2026. Older versions 3yNXjBiJwXw, V9yMiD5FYxI and tBNQn8OnI08 are the owner's to delete. A daily run must not touch them.)
 
 ## Ideas
 - The Ghost Is a Bedsheet
