@@ -16,7 +16,8 @@
 ## Files
 - ep1.py: drawing kit (golu, chiku, props, room). ep2.py: park, balloon, bird, bush. ep3.py: bike, helmet, road, snail, parachute, and the newest scene pattern.
 - ep4.py: lane (houses, sun/rain), rain, umbrella, frog, big leaf, stackable pots, stretchy ears (EAR).
-- audio.py to audio4.py: sound (audio4.py loads as python3 audio4.py out.wav). The part before "# 1 opening" in audio.py is the reusable synth kit.
+- audio.py to audio5.py: sound (run as python3 audio5.py out.wav; set D to the video length). The part before "# 1 opening" in audio.py is the reusable synth kit.
+- ep5.py: hill station, train (engine, coach, wagon, riders), passengers (critter, head: bunny, frog, chick, mouse, tortoise), samosa, hand pump, suitcase, mask, puff/smoke, pine, fair (mela), hiccup pose (hk).
 - Needs: pip install pycairo numpy scipy, plus ffmpeg and the Poppins font.
 
 ## Steps
@@ -32,6 +33,7 @@
 2. The Runaway Balloon - public, id xpkejbQQr50
 3. Laddoo Learns Cycling - public, id WOFPtasMk2g
 4. The Tiny Umbrella - 26 Dec 2026 (India), daily job, public, id gwnMyXQEuxc. Place: rainy village lane. Gags: head/tummy umbrella, leaf full of water, tower of pots, big ears as shelter, one tiny cloud.
+5. The Hiccup Train - 27 Dec 2026 (India), daily job, public, id QBjPGJT38HE. Place: hill railway station, then a fair with a ferris wheel. Gags: samosas eaten too fast, hand-pump water fountain, BOO mask in a suitcase, hiccups push the broken train, train flies to the fair, the engine catches the hiccups.
 (Corrected copies uploaded 25 Dec 2026. Older versions 3yNXjBiJwXw, V9yMiD5FYxI and tBNQn8OnI08 are the owner's to delete. A daily run must not touch them.)
 
 ## Ideas
@@ -41,5 +43,6 @@
 - The Sleepy Alarm Clock
 - Laddoo the Chef
 - The Muddy Puddle Race
-- The Hiccup Train (Laddoo's hiccups shake a little station)
 - Snowman in a Hurry (building a snowman on a hill before the sun comes out)
+- The Bubble Bath Parade (too much soap in the bathtub fills the whole village with bubbles)
+- The Copycat Parrot (a market parrot repeats every sound Laddoo makes at the wrong moment)
