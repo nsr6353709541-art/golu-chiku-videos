@@ -16,8 +16,9 @@
 ## Files
 - ep1.py: drawing kit (golu, chiku, props, room). ep2.py: park, balloon, bird, bush. ep3.py: bike, helmet, road, snail, parachute, and the newest scene pattern.
 - ep4.py: lane (houses, sun/rain), rain, umbrella, frog, big leaf, stackable pots, stretchy ears (EAR).
-- audio.py to audio5.py: sound (run as python3 audio5.py out.wav; set D to the video length). The part before "# 1 opening" in audio.py is the reusable synth kit.
+- audio.py to audio6.py: sound (run as python3 audio5.py out.wav; set D to the video length). The part before "# 1 opening" in audio.py is the reusable synth kit.
 - ep5.py: hill station, train (engine, coach, wagon, riders), passengers (critter, head: bunny, frog, chick, mouse, tortoise), samosa, hand pump, suitcase, mask, puff/smoke, pine, fair (mela), hiccup pose (hk).
+- ep6.py: snow scenes (winter, sky, slope, flakes, spine = snowy pine, cabin), snowman (can melt), carrot/chilli, pail, basket, snowball, snow bank, woolly caps (G and K wear them; hat=0 removes), skin(u) turns Laddoo red. audio6.py loads the synth kit from audio5.py, so it is the shortest pattern to copy.
 - Needs: pip install pycairo numpy scipy, plus ffmpeg and the Poppins font.
 
 ## Steps
@@ -34,6 +35,7 @@
 3. Laddoo Learns Cycling - public, id WOFPtasMk2g
 4. The Tiny Umbrella - 26 Dec 2026 (India), daily job, public, id gwnMyXQEuxc. Place: rainy village lane. Gags: head/tummy umbrella, leaf full of water, tower of pots, big ears as shelter, one tiny cloud.
 5. The Hiccup Train - 27 Dec 2026 (India), daily job, public, id QBjPGJT38HE. Place: hill railway station, then a fair with a ferris wheel. Gags: samosas eaten too fast, hand-pump water fountain, BOO mask in a suitcase, hiccups push the broken train, train flies to the fair, the engine catches the hiccups.
+6. The Snowman's Nose - 28 Dec 2026 (India), daily job, public, id OVmrq655xjk. Place: snowy mountain village with a cabin. Gags: Laddoo keeps eating the carrot nose, spicy chilli nose turns him red and melts the snowman, giant snowball rolls downhill with both stuck in it, Laddoo becomes a giant snowman, bunny eats the last nose.
 (Corrected copies uploaded 25 Dec 2026. Older versions 3yNXjBiJwXw, V9yMiD5FYxI and tBNQn8OnI08 are the owner's to delete. A daily run must not touch them.)
 
 ## Ideas
@@ -43,6 +45,7 @@
 - The Sleepy Alarm Clock
 - Laddoo the Chef
 - The Muddy Puddle Race
-- Snowman in a Hurry (building a snowman on a hill before the sun comes out)
 - The Bubble Bath Parade (too much soap in the bathtub fills the whole village with bubbles)
 - The Copycat Parrot (a market parrot repeats every sound Laddoo makes at the wrong moment)
+- The Shadow Show (Laddoo's own shadow on the tent wall keeps doing silly things at a camp)
+- The Sticky Jam Jar (at a beach picnic everything Laddoo touches sticks to his trunk)
