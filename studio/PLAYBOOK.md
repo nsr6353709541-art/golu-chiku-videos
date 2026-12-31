@@ -16,11 +16,12 @@
 ## Files
 - ep1.py: drawing kit (golu, chiku, props, room). ep2.py: park, balloon, bird, bush. ep3.py: bike, helmet, road, snail, parachute, and the newest scene pattern.
 - ep4.py: lane (houses, sun/rain), rain, umbrella, frog, big leaf, stackable pots, stretchy ears (EAR).
-- audio.py to audio8.py: sound (run as python3 audio5.py out.wav; set D to the video length). The part before "# 1 opening" in audio.py is the reusable synth kit.
+- audio.py to audio9.py: sound (run as python3 audio5.py out.wav; set D to the video length). The part before "# 1 opening" in audio.py is the reusable synth kit.
 - ep5.py: hill station, train (engine, coach, wagon, riders), passengers (critter, head: bunny, frog, chick, mouse, tortoise), samosa, hand pump, suitcase, mask, puff/smoke, pine, fair (mela), hiccup pose (hk).
 - ep6.py: snow scenes (winter, sky, slope, flakes, spine = snowy pine, cabin), snowman (can melt), carrot/chilli, pail, basket, snowball, snow bank, woolly caps (G and K wear them; hat=0 removes), skin(u) turns Laddoo red. audio6.py loads the synth kit from audio5.py, so it is the shortest pattern to copy.
 - ep7.py: night camp (nightsky, camp, palm, flies), tent (disco colours, on = brightness), lantern, corn (eaten 0 to 1), living shadows (SH = Laddoo, KSh = Phudki, sil = any drawing as a shadow, on_wall clips to the tent), tent cloth lump, big moon, nightcaps, patchwork quilt. Do not name a function S: the preview code overwrites it. audio7.py: burp, giggle, crickets, sneaky music.
 - ep8.py: beach (beach, cpalm, sail; scr scrolls it), jam jar, goo and strand (sticky jam), picnic cloth, bread, beach ball, bucket, starfish, crab, deck chair, parasol, swim ring, boat, sandcastle, smiling wave, pile (things stuck on Laddoo). audio8.py: ukulele strums, sea, squelch.
+- ep9.py: contest hall (hall, scr scrolls it, w = wobble; lantern, windo, rival = contestant with a small jelly), judges (table, banner, 10 cards), jelly (a = wobble, lean, sq = squash, ins = draw something inside), mould, tray, trophy, feather, rosette (ros), shear/GW/KW (Laddoo and Phudki wobble like jelly), bj/bsq (bounce height and squash from a list of landing times). audio9.py: wobble (wob), big boing, comic oom-pah music (oom).
 - Needs: pip install pycairo numpy scipy, plus ffmpeg and the Poppins font.
 
 ## Steps
@@ -40,6 +41,7 @@
 6. The Snowman's Nose - 28 Dec 2026 (India), daily job, public, id OVmrq655xjk. Place: snowy mountain village with a cabin. Gags: Laddoo keeps eating the carrot nose, spicy chilli nose turns him red and melts the snowman, giant snowball rolls downhill with both stuck in it, Laddoo becomes a giant snowman, bunny eats the last nose.
 7. The Silly Shadow - 29 Dec 2026 (India), daily job, public, id 5KYJwii6jhM. Place: moonlit jungle camp with a striped tent. Gags: Laddoo's shadow comes alive on the tent, eats the shadow of his corn (real corn goes bare), freezes when looked at, dance-off, Laddoo runs about under the fallen tent, shadow says sorry on the full moon, midnight snack makes Laddoo burp.
 8. The Sticky Jam Jar - 30 Dec 2026 (India), daily job, public, id SjYBPWN6qrQ. Place: sunny beach. Gags: jam jar stuck on the trunk, everything sticks to Laddoo (ball, bucket, starfish, Phudki, crab in a chair, parasol, boat), a smiling wave washes them in a swirl and leaves a tidy picnic, sticky high five, crab sneaks off with the jar.
+9. The Wobbly Jelly - 31 Dec 2026 (India), daily job, public, id 29y_yKfGQqY. Place: purple contest hall with lanterns and a red carpet. Gags: giant smiling jelly whose wobble is catching (Laddoo, Phudki, lanterns), SHHH freezes everyone, a feather tips it over, Phudki gets stuck inside, jelly bounces down the hall, SPLAT then bounce party with the judges, trophy is jelly too and Laddoo eats it, his tummy wobbles the whole hall.
 (Corrected copies uploaded 25 Dec 2026. Older versions 3yNXjBiJwXw, V9yMiD5FYxI and tBNQn8OnI08 are the owner's to delete. A daily run must not touch them.)
 
 ## Ideas
@@ -53,5 +55,6 @@
 - The Copycat Parrot (a market parrot repeats every sound Laddoo makes at the wrong moment)
 - The Bouncy Bed (at a mattress shop one tiny jump sends Laddoo bouncing across the whole town)
 - The Paint Mix-Up (Laddoo leans on wet paint at a wall-painting day and leaves funny prints on everything)
-- The Wobbly Jelly Tower (at a cooking contest Laddoo must carry a giant jelly across the hall without making it wobble)
 - The Upside-Down Telescope (at a hilltop observatory Laddoo looks through the wrong end and thinks everything has shrunk)
+- The Giggling Garden Hose (the village garden hose has a kink, and the water pops out of every wrong place)
+- The Lift That Tickles (in a tall toy shop the lift stops at a sillier floor each time while Laddoo only wants the snack floor)
